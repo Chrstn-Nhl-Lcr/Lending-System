@@ -14,4 +14,6 @@ A multi-branch lending management web application built with PHP and MySQL/Maria
 * **Backend:** PHP (PDO, session authentication, role guards)
 * **Database:** MySQL / MariaDB (`dblending` schema with stored procedures, triggers, views, and summary tables)
 * **Frontend:** Server-rendered PHP pages with HTML, CSS, and JavaScript
-```[cite: 1, 2]
+
+## PLEASE NOTE that all the data here is NOT REAL, IT'S JUST A SAMPLE!
+
